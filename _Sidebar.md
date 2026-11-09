@@ -13,4 +13,5 @@
 - [[Architecture]]
 - [[Signing and uiAccess|Signing-and-uiAccess]]
 - [[Release Process|Release-Process]]
+- [[Repository Security|Repository-Security]]
 - [[Contributing]]

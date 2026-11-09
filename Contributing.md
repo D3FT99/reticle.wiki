@@ -18,7 +18,8 @@ Bug reports, translations and pull requests are welcome.
 2. Build and test it: `dotnet build Reticle.slnx` and `dotnet test Reticle.slnx`.
 3. When you change behaviour, update `docs/design.md` and the relevant wiki page.
 4. Add tests to `tests/Reticle.Tests` for any change to the dwell engine.
-5. Open the pull request. CI must pass.
+5. Open the pull request. `main` only accepts pull requests: the `build` check must pass, the branch must be up to date, and every review conversation must be resolved. Pull requests merge by rebase.
+6. If you find a security issue, report it privately as described in `SECURITY.md`, not in a public issue.
 
 ### Guidelines
 

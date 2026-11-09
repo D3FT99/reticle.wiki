@@ -19,6 +19,7 @@ It's built on .NET 10 WPF, comes in English and Portuguese (Portugal), and has t
 - [[Architecture]]: the dwell engine, windows, settings, localisation
 - [[Signing and uiAccess|Signing-and-uiAccess]]: why releases are signed and what the installer trusts
 - [[Release Process|Release-Process]]: how to publish a new version with GitHub Actions
+- [[Repository Security|Repository-Security]]: branch and tag rules, the release environment, Actions settings
 - [[Contributing]]
 
 ## Download
