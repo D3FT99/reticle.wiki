@@ -16,7 +16,7 @@ Bug reports, translations and pull requests are welcome.
 
 1. Fork the repository and create a branch from `main`.
 2. Build and test it: `dotnet build Reticle.slnx` and `dotnet test Reticle.slnx`.
-3. When you change behaviour, update `docs/design.md` and the relevant wiki page.
+3. When you change behaviour, update `docs/design.md` and the relevant wiki page in both languages.
 4. Add tests to `tests/Reticle.Tests` for any change to the dwell engine.
 5. Open the pull request. `main` only accepts pull requests: the `build` check must pass, the branch must be up to date, and every review conversation must be resolved. Pull requests merge by rebase.
 6. If you find a security issue, report it privately as described in `SECURITY.md`, not in a public issue.
@@ -33,6 +33,10 @@ Bug reports, translations and pull requests are welcome.
 2. Add the language to `AppLanguage` in `Core/AppSettings.cs`, and map it to its file and culture in the `switch` in `Localization/Localizer.cs`.
 3. Add it to the Settings language picker.
 4. Add the Inno Setup messages file to `[Languages]` in `installer/Reticle.iss`, along with the `[CustomMessages]` translations.
+
+## Translating the wiki
+
+The wiki has an English version (at the root) and a Portuguese (Portugal) version (in the `pt-PT/` folder). When you change a page, update the other version too.
 
 ## Adding a theme
 

@@ -53,6 +53,10 @@ Dependabot (`.github/dependabot.yml`) opens weekly grouped pull requests that up
 | Push protection | On. Pushes that contain known secret formats are blocked. |
 | Private vulnerability reporting | On. See `SECURITY.md`. |
 
+## Wiki
+
+Only repository collaborators can edit the wiki (**Restrict editing to collaborators only**). Wiki edits go live immediately, without a pull request or review.
+
 ## Your account
 
 Branch rules don't help if someone takes over the account that owns the repository. Make sure your GitHub account uses two-factor authentication, preferably a passkey or security key. You can check at **Settings → Password and authentication**.

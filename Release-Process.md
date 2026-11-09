@@ -92,7 +92,7 @@ When you rotate the certificate, because it expires or its key leaks:
 ## Checklist
 
 - [ ] CI is green on `main`
-- [ ] `docs/design.md` and this wiki describe any behaviour changes
+- [ ] `docs/design.md` and this wiki (both languages) describe any behaviour changes
 - [ ] Both language files (`en.xaml`, `pt-PT.xaml`) contain any new strings
 - [ ] Tag pushed and the deployment approved
 - [ ] Release page shows the three assets

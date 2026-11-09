@@ -33,7 +33,7 @@ Change **Dwell time** in [[Settings]]. The ring starts filling after a short set
 
 ## Reticle doesn't start on the sign-in screen
 
-- Check that **On the sign-in screen** is ticked in Settings. Changing it needs administrator approval.
+- Check that **Sign-in screen** is ticked in Settings. Changing it needs administrator approval.
 - Reinstall if `C:\Program Files\Reticle\Reticle.Launcher.exe` is missing. Ease of Access starts the launcher, not `Reticle.exe`.
 - Look for `Ease of Access LocalMachine start set to True` in the log.
 

@@ -1,3 +1,5 @@
+**English** · [Português (Portugal)](Início)
+
 # Reticle
 
 Reticle clicks for you on Windows 10 and 11. Rest the pointer on something and Reticle clicks it, so you never have to press a button. It's made for head mice, eye gaze, and any pointing device where pressing a button is hard.

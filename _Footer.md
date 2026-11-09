@@ -1,1 +1,1 @@
-Reticle · MIT License · [Releases](../releases) · [Issues](../issues)
+Reticle · MIT License · [Releases](../releases) · [Issues](../issues) · [Português](Início)

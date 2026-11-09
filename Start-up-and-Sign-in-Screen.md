@@ -6,11 +6,11 @@ Reticle can start by itself through Windows **Ease of Access**, the same mechani
 
 1. Open [[Settings]].
 2. Under **Start Reticle automatically**, choose one or both:
-   - **When I sign in**: starts on your own desktop, for your account only.
-   - **On the sign-in screen**: starts before anyone signs in, so you can sign in hands-free. This applies to the whole machine.
+   - **Desktop and User Account Control (UAC) prompts**: starts on your own desktop, for your account only.
+   - **Sign-in screen**: starts before anyone signs in, so you can sign in hands-free. This applies to the whole machine.
 3. The first time, Windows asks for administrator approval so Reticle can register itself.
 
-These options are hidden when Reticle is already running on the sign-in screen.
+Some changes only take effect the next time you start your computer. These options are hidden when Reticle is already running on the sign-in screen.
 
 ## What Reticle changes in Windows
 
