@@ -69,8 +69,9 @@ $cert = New-SelfSignedCertificate -Type CodeSigningCert -Subject 'CN=Reticle' `
 $password = [Convert]::ToBase64String((1..32 | ForEach-Object { Get-Random -Maximum 256 }) -as [byte[]])
 $pfx = Join-Path $env:TEMP 'reticle-signing.pfx'
 Export-PfxCertificate -Cert $cert -FilePath $pfx -Password (ConvertTo-SecureString $password -AsPlainText -Force) | Out-Null
-[Convert]::ToBase64String([IO.File]::ReadAllBytes($pfx)) | gh secret set SIGNING_CERT_PFX
-$password | gh secret set SIGNING_CERT_PASSWORD
+# Pass values with --body: piping into gh from Windows PowerShell can add a byte-order mark.
+gh secret set SIGNING_CERT_PFX --body ([Convert]::ToBase64String([IO.File]::ReadAllBytes($pfx)))
+gh secret set SIGNING_CERT_PASSWORD --body $password
 Remove-Item $pfx
 Remove-Item "Cert:\CurrentUser\My\$($cert.Thumbprint)" -DeleteKey
 ```
