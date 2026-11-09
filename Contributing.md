@@ -1,0 +1,38 @@
+# Contributing
+
+Bug reports, translations and pull requests are welcome.
+
+## Reporting bugs
+
+[Open an issue](../issues/new) and include:
+
+- your Windows version and display scaling
+- the Reticle version
+- your pointing device (head mouse, eye tracker, …)
+- what you expected and what happened
+- `%LocalAppData%\Reticle\Reticle.log`
+
+## Pull requests
+
+1. Fork the repository and create a branch from `main`.
+2. Build and test it: `dotnet build Reticle.slnx` and `dotnet test Reticle.slnx`.
+3. When you change behaviour, update `docs/design.md` and the relevant wiki page.
+4. Add tests to `tests/Reticle.Tests` for any change to the dwell engine.
+5. Open the pull request. CI must pass.
+
+### Guidelines
+
+- Every interactive control must be usable by dwelling: at least 36 DIPs, and no hover-only or keyboard-only features.
+- Nothing may take focus away from the user's application.
+- Use `DynamicResource` for brushes and strings so themes and languages switch while Reticle runs.
+
+## Adding a language
+
+1. Copy `src/Reticle/Localization/en.xaml` to `<culture>.xaml` and translate every value. Keep the keys unchanged.
+2. Add the language to `AppLanguage` in `Core/AppSettings.cs`, and map it to its file and culture in the `switch` in `Localization/Localizer.cs`.
+3. Add it to the Settings language picker.
+4. Add the Inno Setup messages file to `[Languages]` in `installer/Reticle.iss`, along with the `[CustomMessages]` translations.
+
+## Adding a theme
+
+Copy one of `src/Reticle/Themes/Palettes/*.xaml` and keep every brush key. Name the file after a new `AppTheme` value (for example `HighContrast.xaml` for `AppTheme.HighContrast`), because `ThemeManager` loads `Themes/Palettes/<theme>.xaml` by name. Then add the theme to the Settings theme picker.
